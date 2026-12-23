@@ -1,0 +1,617 @@
+{
+  "context_partner": "Cedar",
+  "design_version": "pos1",
+  "eligibility": {
+    "candidates": 108,
+    "eligible_names": 100,
+    "pairs_formed": 8,
+    "rejected": {
+      "Acacia": "reserved initial",
+      "Cedar": "used by the v2 design",
+      "Foxglove": "reserved initial",
+      "Ox": "length outside 4-10",
+      "Policy": "word of the template text",
+      "Poplar": "used by the v2 design",
+      "Sweet-pea": "not one capitalised alphabetic word",
+      "Yarrow": "reserved initial"
+    },
+    "rejected_by_reason": {
+      "length outside 4-10": 1,
+      "not one capitalised alphabetic word": 1,
+      "reserved initial": 3,
+      "used by the v2 design": 2,
+      "word of the template text": 1
+    },
+    "signature_groups": {
+      "[1, 1, 1]": 5,
+      "[2, 2, 2]": 59,
+      "[3, 3, 3]": 29,
+      "[4, 4, 4]": 7
+    }
+  },
+  "pair_signatures": {
+    "Calla/Sesame": [
+      2,
+      2,
+      2
+    ],
+    "Chicory/Geranium": [
+      2,
+      2,
+      2
+    ],
+    "Gladiolus/Heliotrope": [
+      4,
+      4,
+      4
+    ],
+    "Hollyhock/Tarragon": [
+      3,
+      3,
+      3
+    ],
+    "Hyacinth/Oregano": [
+      3,
+      3,
+      3
+    ],
+    "Mango/Raspberry": [
+      1,
+      1,
+      1
+    ],
+    "Medlar/Cassia": [
+      2,
+      2,
+      2
+    ],
+    "Mugwort/Radish": [
+      2,
+      2,
+      2
+    ]
+  },
+  "pairs": [
+    [
+      "Calla",
+      "Sesame"
+    ],
+    [
+      "Gladiolus",
+      "Heliotrope"
+    ],
+    [
+      "Hollyhock",
+      "Tarragon"
+    ],
+    [
+      "Hyacinth",
+      "Oregano"
+    ],
+    [
+      "Chicory",
+      "Geranium"
+    ],
+    [
+      "Mugwort",
+      "Radish"
+    ],
+    [
+      "Medlar",
+      "Cassia"
+    ],
+    [
+      "Mango",
+      "Raspberry"
+    ]
+  ],
+  "pool_sha256": "a7338f1216cdf44b3194d1ac54acbb74599730460af5d34115c78c7f3876a93b",
+  "seed": 20261219,
+  "signatures": {
+    "Calla": [
+      2,
+      2,
+      2
+    ],
+    "Camphor": [
+      3,
+      3,
+      3
+    ],
+    "Canna": [
+      2,
+      2,
+      2
+    ],
+    "Caraway": [
+      2,
+      2,
+      2
+    ],
+    "Cardamom": [
+      3,
+      3,
+      3
+    ],
+    "Carob": [
+      2,
+      2,
+      2
+    ],
+    "Cashew": [
+      2,
+      2,
+      2
+    ],
+    "Cassia": [
+      2,
+      2,
+      2
+    ],
+    "Catnip": [
+      2,
+      2,
+      2
+    ],
+    "Cattail": [
+      3,
+      3,
+      3
+    ],
+    "Chervil": [
+      3,
+      3,
+      3
+    ],
+    "Chicory": [
+      2,
+      2,
+      2
+    ],
+    "Cilantro": [
+      3,
+      3,
+      3
+    ],
+    "Citron": [
+      2,
+      2,
+      2
+    ],
+    "Clematis": [
+      2,
+      2,
+      2
+    ],
+    "Clove": [
+      2,
+      2,
+      2
+    ],
+    "Columbine": [
+      2,
+      2,
+      2
+    ],
+    "Coriander": [
+      3,
+      3,
+      3
+    ],
+    "Cosmos": [
+      1,
+      1,
+      1
+    ],
+    "Cowslip": [
+      3,
+      3,
+      3
+    ],
+    "Crocus": [
+      2,
+      2,
+      2
+    ],
+    "Cumin": [
+      2,
+      2,
+      2
+    ],
+    "Currant": [
+      3,
+      3,
+      3
+    ],
+    "Daffodil": [
+      4,
+      4,
+      4
+    ],
+    "Delphinium": [
+      3,
+      3,
+      3
+    ],
+    "Dittany": [
+      3,
+      3,
+      3
+    ],
+    "Gentian": [
+      2,
+      2,
+      2
+    ],
+    "Geranium": [
+      2,
+      2,
+      2
+    ],
+    "Gladiolus": [
+      4,
+      4,
+      4
+    ],
+    "Gorse": [
+      2,
+      2,
+      2
+    ],
+    "Guava": [
+      2,
+      2,
+      2
+    ],
+    "Heliotrope": [
+      4,
+      4,
+      4
+    ],
+    "Hemlock": [
+      2,
+      2,
+      2
+    ],
+    "Hollyhock": [
+      3,
+      3,
+      3
+    ],
+    "Hosta": [
+      2,
+      2,
+      2
+    ],
+    "Hyacinth": [
+      3,
+      3,
+      3
+    ],
+    "Hydrangea": [
+      4,
+      4,
+      4
+    ],
+    "Hyssop": [
+      3,
+      3,
+      3
+    ],
+    "Indigo": [
+      2,
+      2,
+      2
+    ],
+    "Jojoba": [
+      3,
+      3,
+      3
+    ],
+    "Jonquil": [
+      2,
+      2,
+      2
+    ],
+    "Kudzu": [
+      3,
+      3,
+      3
+    ],
+    "Larkspur": [
+      4,
+      4,
+      4
+    ],
+    "Lemongrass": [
+      4,
+      4,
+      4
+    ],
+    "Lentil": [
+      2,
+      2,
+      2
+    ],
+    "Lichen": [
+      2,
+      2,
+      2
+    ],
+    "Lovage": [
+      2,
+      2,
+      2
+    ],
+    "Lupine": [
+      2,
+      2,
+      2
+    ],
+    "Mallow": [
+      2,
+      2,
+      2
+    ],
+    "Mango": [
+      1,
+      1,
+      1
+    ],
+    "Mangrove": [
+      2,
+      2,
+      2
+    ],
+    "Marjoram": [
+      3,
+      3,
+      3
+    ],
+    "Medlar": [
+      2,
+      2,
+      2
+    ],
+    "Melon": [
+      2,
+      2,
+      2
+    ],
+    "Mugwort": [
+      2,
+      2,
+      2
+    ],
+    "Mustard": [
+      2,
+      2,
+      2
+    ],
+    "Okra": [
+      2,
+      2,
+      2
+    ],
+    "Oleander": [
+      2,
+      2,
+      2
+    ],
+    "Oregano": [
+      3,
+      3,
+      3
+    ],
+    "Osier": [
+      2,
+      2,
+      2
+    ],
+    "Pansy": [
+      3,
+      3,
+      3
+    ],
+    "Papaya": [
+      2,
+      2,
+      2
+    ],
+    "Parsley": [
+      2,
+      2,
+      2
+    ],
+    "Parsnip": [
+      2,
+      2,
+      2
+    ],
+    "Persimmon": [
+      3,
+      3,
+      3
+    ],
+    "Petunia": [
+      3,
+      3,
+      3
+    ],
+    "Pistachio": [
+      3,
+      3,
+      3
+    ],
+    "Plantain": [
+      2,
+      2,
+      2
+    ],
+    "Pomelo": [
+      2,
+      2,
+      2
+    ],
+    "Poppy": [
+      2,
+      2,
+      2
+    ],
+    "Privet": [
+      2,
+      2,
+      2
+    ],
+    "Pumpkin": [
+      1,
+      1,
+      1
+    ],
+    "Quinoa": [
+      2,
+      2,
+      2
+    ],
+    "Radish": [
+      2,
+      2,
+      2
+    ],
+    "Ragweed": [
+      2,
+      2,
+      2
+    ],
+    "Raspberry": [
+      1,
+      1,
+      1
+    ],
+    "Rhubarb": [
+      3,
+      3,
+      3
+    ],
+    "Rosemary": [
+      2,
+      2,
+      2
+    ],
+    "Rutabaga": [
+      3,
+      3,
+      3
+    ],
+    "Saffron": [
+      3,
+      3,
+      3
+    ],
+    "Sedge": [
+      2,
+      2,
+      2
+    ],
+    "Senna": [
+      2,
+      2,
+      2
+    ],
+    "Sesame": [
+      2,
+      2,
+      2
+    ],
+    "Snowdrop": [
+      2,
+      2,
+      2
+    ],
+    "Sorghum": [
+      3,
+      3,
+      3
+    ],
+    "Spinach": [
+      2,
+      2,
+      2
+    ],
+    "Sunflower": [
+      2,
+      2,
+      2
+    ],
+    "Tansy": [
+      3,
+      3,
+      3
+    ],
+    "Taro": [
+      2,
+      2,
+      2
+    ],
+    "Tarragon": [
+      3,
+      3,
+      3
+    ],
+    "Thyme": [
+      2,
+      2,
+      2
+    ],
+    "Trillium": [
+      3,
+      3,
+      3
+    ],
+    "Turmeric": [
+      2,
+      2,
+      2
+    ],
+    "Turnip": [
+      2,
+      2,
+      2
+    ],
+    "Vanilla": [
+      1,
+      1,
+      1
+    ],
+    "Vetch": [
+      2,
+      2,
+      2
+    ],
+    "Viburnum": [
+      3,
+      3,
+      3
+    ],
+    "Woodbine": [
+      2,
+      2,
+      2
+    ],
+    "Wormwood": [
+      2,
+      2,
+      2
+    ],
+    "Zelkova": [
+      4,
+      4,
+      4
+    ]
+  },
+  "spec_sha256": "6017a2caf0f7799f2da62554ab253f6db035ca6f656205ebed4113889d4db96b",
+  "tokenizer_sha256": {
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+  }
+}

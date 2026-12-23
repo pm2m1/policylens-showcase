@@ -1,0 +1,30 @@
+[project]
+name = "policylens-showcase"
+version = "1.0.0"
+description = "Reproducible behavioural evaluation of language models under controlled rule-application and presentation-order interventions (offline showcase of PolicyLens xm1b)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSES/*", "NOTICE"]
+authors = [{ name = "Parth Mishra" }]
+dependencies = []  # standard library only; no model or ML package is needed
+
+[project.urls]
+"Research repository" = "https://github.com/pm2m1/policylens"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["uv_build>=0.8,<0.13"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = ["policylens", "policylens_showcase"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

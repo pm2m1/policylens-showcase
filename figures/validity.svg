@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="438" viewBox="0 0 940 438" role="img" aria-labelledby="title desc">
+<title id="title">Output validity</title>
+<desc id="desc">Valid first-token share in Study B. Qwen3-4B 61.6% under both rules; Qwen3-8B 100% under both; Mistral-7B 0% strict and 100% spacing variant.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#d9d9d9"/><line x1="0" y1="0" x2="0" y2="6" stroke="#9a9a9a" stroke-width="2"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker></defs>
+<rect x="0.5" y="0.5" width="939.0" height="437.0" rx="10" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+<text x="40.0" y="36.0" font-size="18" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Output validity depends on the outcome rule</text>
+<text x="40.0" y="58.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Share of first tokens that are a code letter. Strict: exactly the letter token (headline). Spacing variant: also the letter with a leading space.</text>
+<line x1="250.0" y1="92.0" x2="250.0" y2="362.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="250.0" y="378.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">0%</text>
+<line x1="352.5" y1="92.0" x2="352.5" y2="362.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="352.5" y="378.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">25%</text>
+<line x1="455.0" y1="92.0" x2="455.0" y2="362.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="455.0" y="378.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">50%</text>
+<line x1="557.5" y1="92.0" x2="557.5" y2="362.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="557.5" y="378.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">75%</text>
+<line x1="660.0" y1="92.0" x2="660.0" y2="362.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="660.0" y="378.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">100%</text>
+<text x="40.0" y="118.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Qwen3-4B</text>
+<text x="130.0" y="115.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">strict (headline)</text>
+<rect x="250.0" y="100.0" width="410.0" height="20.0" rx="4" fill="#f6f7f9" stroke="none" stroke-width="1"/>
+<rect x="250.0" y="100.0" width="252.4" height="20.0" rx="4" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="672.0" y="115.0" font-size="12" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">61.6%  (20,170/32,768)  reported</text>
+<text x="130.0" y="149.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">spacing variant</text>
+<rect x="250.0" y="134.0" width="410.0" height="20.0" rx="4" fill="#f6f7f9" stroke="none" stroke-width="1"/>
+<rect x="250.0" y="134.0" width="252.4" height="20.0" rx="4" fill="#1757ac" stroke="none" stroke-width="1"/>
+<text x="672.0" y="149.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">61.6%  (20,170/32,768)</text>
+<text x="40.0" y="206.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Qwen3-8B</text>
+<text x="130.0" y="203.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">strict (headline)</text>
+<rect x="250.0" y="188.0" width="410.0" height="20.0" rx="4" fill="#f6f7f9" stroke="none" stroke-width="1"/>
+<rect x="250.0" y="188.0" width="410.0" height="20.0" rx="4" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="672.0" y="203.0" font-size="12" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">100.0%  (32,768/32,768)  reported</text>
+<text x="130.0" y="237.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">spacing variant</text>
+<rect x="250.0" y="222.0" width="410.0" height="20.0" rx="4" fill="#f6f7f9" stroke="none" stroke-width="1"/>
+<rect x="250.0" y="222.0" width="410.0" height="20.0" rx="4" fill="#1757ac" stroke="none" stroke-width="1"/>
+<text x="672.0" y="237.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">100.0%  (32,768/32,768)</text>
+<text x="40.0" y="294.0" font-size="13.5" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Mistral-7B</text>
+<text x="130.0" y="291.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">strict (headline)</text>
+<rect x="250.0" y="276.0" width="410.0" height="20.0" rx="4" fill="#f6f7f9" stroke="none" stroke-width="1"/>
+<text x="672.0" y="291.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">0.0%  (0/32,768)</text>
+<text x="130.0" y="325.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">spacing variant</text>
+<rect x="250.0" y="310.0" width="410.0" height="20.0" rx="4" fill="#f6f7f9" stroke="none" stroke-width="1"/>
+<rect x="250.0" y="310.0" width="410.0" height="20.0" rx="4" fill="#1757ac" stroke="none" stroke-width="1"/>
+<text x="672.0" y="325.0" font-size="12" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">100.0%  (32,768/32,768)  reported</text>
+<text x="40.0" y="402.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Study B, 32,768 prompts per checkpoint. For both Qwen checkpoints the two rules agree on every prompt.</text>
+<text x="40.0" y="420.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Mistral-7B's strict outcome is 0% valid, so it gives no estimate (not a zero effect); its results use the registered secondary rule.</text>
+</svg>

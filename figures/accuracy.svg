@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="336" viewBox="0 0 880 336" role="img" aria-labelledby="title desc">
+<title id="title">Study B accuracy</title>
+<desc id="desc">Stacked bars of correct, wrong-code and invalid first tokens over 32,768 Study B prompts: Qwen3-4B 36.1% correct, Qwen3-8B 63.6%, Mistral-7B 62.6% (secondary rule).</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#d9d9d9"/><line x1="0" y1="0" x2="0" y2="6" stroke="#9a9a9a" stroke-width="2"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker></defs>
+<rect x="0.5" y="0.5" width="879.0" height="335.0" rx="10" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+<text x="40.0" y="36.0" font-size="18" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Study B answers: correct, wrong code, or invalid</text>
+<text x="40.0" y="58.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">All 32,768 Study B prompts per checkpoint (reported first-token rule). A constant answer would score 50% correct.</text>
+<rect x="170.0" y="86.0" width="12.0" height="12.0" rx="2" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="188.0" y="96.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">correct</text>
+<rect x="280.0" y="86.0" width="12.0" height="12.0" rx="2" fill="#f47230" stroke="none" stroke-width="1"/>
+<text x="298.0" y="96.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">wrong code</text>
+<rect x="390.0" y="86.0" width="12.0" height="12.0" rx="2" fill="url(#hatch)" stroke="none" stroke-width="1"/>
+<text x="408.0" y="96.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">invalid</text>
+<text x="40.0" y="144.0" font-size="13" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Qwen3-4B</text>
+<rect x="170.0" y="128.0" width="203.7" height="26.0" rx="3" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="178.0" y="146.0" font-size="12" fill="#ffffff" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">36.1%</text>
+<rect x="375.7" y="128.0" width="143.1" height="26.0" rx="3" fill="#f47230" stroke="none" stroke-width="1"/>
+<text x="383.7" y="146.0" font-size="12" fill="#ffffff" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">25.5%</text>
+<rect x="520.9" y="128.0" width="217.1" height="26.0" rx="3" fill="url(#hatch)" stroke="none" stroke-width="1"/>
+<text x="528.9" y="146.0" font-size="12" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">38.4%</text>
+<text x="750.0" y="146.0" font-size="11" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">11,826 correct</text>
+<text x="40.0" y="190.0" font-size="13" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Qwen3-8B</text>
+<rect x="170.0" y="174.0" width="360.3" height="26.0" rx="3" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="178.0" y="192.0" font-size="12" fill="#ffffff" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">63.6%</text>
+<rect x="532.3" y="174.0" width="205.7" height="26.0" rx="3" fill="#f47230" stroke="none" stroke-width="1"/>
+<text x="540.3" y="192.0" font-size="12" fill="#ffffff" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">36.4%</text>
+<text x="750.0" y="192.0" font-size="11" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">20,828 correct</text>
+<text x="40.0" y="236.0" font-size="13" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Mistral-7B *</text>
+<rect x="170.0" y="220.0" width="354.7" height="26.0" rx="3" fill="#257de0" stroke="none" stroke-width="1"/>
+<text x="178.0" y="238.0" font-size="12" fill="#ffffff" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">62.6%</text>
+<rect x="526.7" y="220.0" width="211.3" height="26.0" rx="3" fill="#f47230" stroke="none" stroke-width="1"/>
+<text x="534.7" y="238.0" font-size="12" fill="#ffffff" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">37.4%</text>
+<text x="750.0" y="238.0" font-size="11" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">20,503 correct</text>
+<line x1="455.0" y1="116.0" x2="455.0" y2="262.0" stroke="#9a9a9a" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="455.0" y="276.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">50%</text>
+<text x="40.0" y="300.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">* Mistral-7B: spacing-variant rule (registered secondary). Under the strict rule all of its outputs are invalid.</text>
+<text x="40.0" y="318.0" font-size="11.5" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Accuracy counts invalid outputs as wrong. Much of Qwen3-4B's lower accuracy reflects invalid output: 38.4% of its first tokens were not a code.</text>
+</svg>

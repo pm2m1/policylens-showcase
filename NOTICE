@@ -1,0 +1,22 @@
+PolicyLens showcase
+Copyright 2026 Parth Mishra
+
+This repository is a curated presentation of PolicyLens release xm1b-v1.0.0
+(https://github.com/pm2m1/policylens, commit 4ff33f9d6dfe08988803a44098830c9ff3094391).
+
+The source code, configuration and tests are licensed under the Apache License, Version 2.0
+(see LICENSE). The documentation, figures, synthetic name selections and aggregate statistics
+are licensed under the Creative Commons Attribution 4.0 International licence (see
+LICENSES/CC-BY-4.0.txt). Model outputs (results/recorded_outcomes.json and the prediction
+records in examples/worked_example.json) are distributed for verification only, and no licence
+is granted for them. LICENSING.md gives the class of every path.
+
+The files in src/policylens/, the two files in data/ and three test files are unchanged copies
+from the release named above, which carries the same licences.
+
+Some of the code and text was drafted by an AI coding assistant under the author's direction
+(see docs/ai_assistance.md).
+
+The model outputs were produced by Qwen/Qwen3-4B and Qwen/Qwen3-8B (Apache 2.0, Copyright 2024
+Alibaba Cloud) and mistralai/Mistral-7B-Instruct-v0.3 (Apache 2.0). Third-party material is
+listed in THIRD_PARTY_NOTICES.md.

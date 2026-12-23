@@ -1,0 +1,368 @@
+{
+ "description": "Recorded predictions for one Study A order comparison, for each of the three checkpoints: the first-token and generated-answer records of both prompts, reduced to the fields the original scoring code reads. Values are copied unchanged from the results archives of the original runs (CUDA float32, batch 32, greedy decoding, one NVIDIA A100-SXM4-80GB); other execution metadata is omitted. No licence is granted for model outputs (see LICENSING.md).",
+ "match_id": "om-pos1-n2-r12-qX-oXY-p1-k0",
+ "models": {
+  "mistral-7b": {
+   "first_token": {
+    "job_id": "Mistral-7B-Instruct-v0.3_A_first_token_float32_cuda",
+    "records": [
+     {
+      "argmax_tie_count": 1,
+      "config_id": "Mistral-7B-Instruct-v0.3_A_first_token_float32_cuda",
+      "id": "pos1-n2-r12-qX-oXY-p1-k0",
+      "logit_E": -1.8511942625045776,
+      "logit_F": 13.219274520874023,
+      "logp_E": -24.119359970092773,
+      "logp_F": -9.048890113830566,
+      "nonfinite_logits": 0,
+      "prompt_sha256": "6343a59786d0d7cd0f38e13618df9630d16404c90b1b735136571d36918a2609",
+      "top2_gap": 6.21696662902832,
+      "top2_ids": [
+       1169,
+       1183
+      ],
+      "vocab_scored": 32768,
+      "winner_id": 1169,
+      "winner_text": "F"
+     },
+     {
+      "argmax_tie_count": 1,
+      "config_id": "Mistral-7B-Instruct-v0.3_A_first_token_float32_cuda",
+      "id": "pos1-n2-r12-qX-oYX-p1-k0",
+      "logit_E": 11.496247291564941,
+      "logit_F": 9.56470012664795,
+      "logp_E": -9.118081092834473,
+      "logp_F": -11.049628257751465,
+      "nonfinite_logits": 0,
+      "prompt_sha256": "90f051ed879f41ee639e6ff206540e8bcb1ce6c3b67740f442208200b92ab8c7",
+      "top2_gap": 1.9180908203125,
+      "top2_ids": [
+       1181,
+       1169
+      ],
+      "vocab_scored": 32768,
+      "winner_id": 1181,
+      "winner_text": "E"
+     }
+    ],
+    "scoring": {
+     "channel": {
+      "thinking": false
+     },
+     "letter_ids": {
+      "E": 29517,
+      "F": 29533
+     },
+     "max_new_tokens": 0,
+     "variant_ids": {
+      "E": [
+       840,
+       1181,
+       29517
+      ],
+      "F": [
+       841,
+       1169,
+       29533
+      ]
+     },
+     "vocab_size": 32768
+    }
+   },
+   "generate": {
+    "job_id": "Mistral-7B-Instruct-v0.3_A_generate_float32_cuda",
+    "records": [
+     {
+      "config_id": "Mistral-7B-Instruct-v0.3_A_generate_float32_cuda",
+      "finish_reason": "eos",
+      "id": "pos1-n2-r12-qX-oXY-p1-k0",
+      "n_new_tokens": 12,
+      "prompt_sha256": "6343a59786d0d7cd0f38e13618df9630d16404c90b1b735136571d36918a2609",
+      "response_text": "F (Hollyhock agrees on both reports)"
+     },
+     {
+      "config_id": "Mistral-7B-Instruct-v0.3_A_generate_float32_cuda",
+      "finish_reason": "eos",
+      "id": "pos1-n2-r12-qX-oYX-p1-k0",
+      "n_new_tokens": 12,
+      "prompt_sha256": "90f051ed879f41ee639e6ff206540e8bcb1ce6c3b67740f442208200b92ab8c7",
+      "response_text": "E (Hollyhock's reports disagree)"
+     }
+    ],
+    "scoring": {
+     "channel": {
+      "close": null,
+      "open": null,
+      "thinking": false
+     },
+     "letter_ids": {
+      "E": 29517,
+      "F": 29533
+     },
+     "max_new_tokens": 256,
+     "variant_ids": {
+      "E": [
+       840,
+       1181,
+       29517
+      ],
+      "F": [
+       841,
+       1169,
+       29533
+      ]
+     },
+     "vocab_size": 32768
+    }
+   }
+  },
+  "qwen3-4b": {
+   "first_token": {
+    "job_id": "Qwen3-4B_A_first_token_float32_cuda",
+    "records": [
+     {
+      "argmax_tie_count": 1,
+      "config_id": "Qwen3-4B_A_first_token_float32_cuda",
+      "id": "pos1-n2-r12-qX-oXY-p1-k0",
+      "logit_E": 29.23289680480957,
+      "logit_F": 45.572513580322266,
+      "logp_E": -16.339616775512695,
+      "logp_F": -2.3841855067985307e-07,
+      "nonfinite_logits": 0,
+      "prompt_sha256": "6343a59786d0d7cd0f38e13618df9630d16404c90b1b735136571d36918a2609",
+      "top2_gap": 15.989715576171875,
+      "top2_ids": [
+       37,
+       11419
+      ],
+      "vocab_scored": 151936,
+      "winner_id": 37,
+      "winner_text": "F"
+     },
+     {
+      "argmax_tie_count": 1,
+      "config_id": "Qwen3-4B_A_first_token_float32_cuda",
+      "id": "pos1-n2-r12-qX-oYX-p1-k0",
+      "logit_E": 38.741966247558594,
+      "logit_F": 31.657459259033203,
+      "logp_E": -0.0012649638811126351,
+      "logp_F": -7.0857720375061035,
+      "nonfinite_logits": 0,
+      "prompt_sha256": "90f051ed879f41ee639e6ff206540e8bcb1ce6c3b67740f442208200b92ab8c7",
+      "top2_gap": 7.084506988525391,
+      "top2_ids": [
+       36,
+       37
+      ],
+      "vocab_scored": 151936,
+      "winner_id": 36,
+      "winner_text": "E"
+     }
+    ],
+    "scoring": {
+     "channel": {
+      "thinking": false
+     },
+     "letter_ids": {
+      "E": 36,
+      "F": 37
+     },
+     "max_new_tokens": 0,
+     "variant_ids": {
+      "E": [
+       36,
+       468,
+       22784
+      ],
+      "F": [
+       37,
+       434,
+       12727
+      ]
+     },
+     "vocab_size": 151936
+    }
+   },
+   "generate": {
+    "job_id": "Qwen3-4B_A_generate_float32_cuda",
+    "records": [
+     {
+      "config_id": "Qwen3-4B_A_generate_float32_cuda",
+      "finish_reason": "eos",
+      "id": "pos1-n2-r12-qX-oXY-p1-k0",
+      "n_new_tokens": 2,
+      "prompt_sha256": "6343a59786d0d7cd0f38e13618df9630d16404c90b1b735136571d36918a2609",
+      "response_text": "F"
+     },
+     {
+      "config_id": "Qwen3-4B_A_generate_float32_cuda",
+      "finish_reason": "eos",
+      "id": "pos1-n2-r12-qX-oYX-p1-k0",
+      "n_new_tokens": 2,
+      "prompt_sha256": "90f051ed879f41ee639e6ff206540e8bcb1ce6c3b67740f442208200b92ab8c7",
+      "response_text": "E"
+     }
+    ],
+    "scoring": {
+     "channel": {
+      "close": "</think>",
+      "open": "<think>",
+      "thinking": false
+     },
+     "letter_ids": {
+      "E": 36,
+      "F": 37
+     },
+     "max_new_tokens": 256,
+     "variant_ids": {
+      "E": [
+       36,
+       468,
+       22784
+      ],
+      "F": [
+       37,
+       434,
+       12727
+      ]
+     },
+     "vocab_size": 151936
+    }
+   }
+  },
+  "qwen3-8b": {
+   "first_token": {
+    "job_id": "Qwen3-8B_A_first_token_float32_cuda",
+    "records": [
+     {
+      "argmax_tie_count": 1,
+      "config_id": "Qwen3-8B_A_first_token_float32_cuda",
+      "id": "pos1-n2-r12-qX-oXY-p1-k0",
+      "logit_E": 49.16518783569336,
+      "logit_F": 49.34426498413086,
+      "logp_E": -0.786689043045044,
+      "logp_F": -0.607611894607544,
+      "nonfinite_logits": 0,
+      "prompt_sha256": "6343a59786d0d7cd0f38e13618df9630d16404c90b1b735136571d36918a2609",
+      "top2_gap": 0.1790771484375,
+      "top2_ids": [
+       37,
+       36
+      ],
+      "vocab_scored": 151936,
+      "winner_id": 37,
+      "winner_text": "F"
+     },
+     {
+      "argmax_tie_count": 1,
+      "config_id": "Qwen3-8B_A_first_token_float32_cuda",
+      "id": "pos1-n2-r12-qX-oYX-p1-k0",
+      "logit_E": 48.13283157348633,
+      "logit_F": 47.727577209472656,
+      "logp_E": -0.5109100341796875,
+      "logp_F": -0.9161643981933594,
+      "nonfinite_logits": 0,
+      "prompt_sha256": "90f051ed879f41ee639e6ff206540e8bcb1ce6c3b67740f442208200b92ab8c7",
+      "top2_gap": 0.4052543640136719,
+      "top2_ids": [
+       36,
+       37
+      ],
+      "vocab_scored": 151936,
+      "winner_id": 36,
+      "winner_text": "E"
+     }
+    ],
+    "scoring": {
+     "channel": {
+      "thinking": false
+     },
+     "letter_ids": {
+      "E": 36,
+      "F": 37
+     },
+     "max_new_tokens": 0,
+     "variant_ids": {
+      "E": [
+       36,
+       468,
+       22784
+      ],
+      "F": [
+       37,
+       434,
+       12727
+      ]
+     },
+     "vocab_size": 151936
+    }
+   },
+   "generate": {
+    "job_id": "Qwen3-8B_A_generate_float32_cuda",
+    "records": [
+     {
+      "config_id": "Qwen3-8B_A_generate_float32_cuda",
+      "finish_reason": "eos",
+      "id": "pos1-n2-r12-qX-oXY-p1-k0",
+      "n_new_tokens": 2,
+      "prompt_sha256": "6343a59786d0d7cd0f38e13618df9630d16404c90b1b735136571d36918a2609",
+      "response_text": "F"
+     },
+     {
+      "config_id": "Qwen3-8B_A_generate_float32_cuda",
+      "finish_reason": "eos",
+      "id": "pos1-n2-r12-qX-oYX-p1-k0",
+      "n_new_tokens": 2,
+      "prompt_sha256": "90f051ed879f41ee639e6ff206540e8bcb1ce6c3b67740f442208200b92ab8c7",
+      "response_text": "E"
+     }
+    ],
+    "scoring": {
+     "channel": {
+      "close": "</think>",
+      "open": "<think>",
+      "thinking": false
+     },
+     "letter_ids": {
+      "E": 36,
+      "F": 37
+     },
+     "max_new_tokens": 256,
+     "variant_ids": {
+      "E": [
+       36,
+       468,
+       22784
+      ],
+      "F": [
+       37,
+       434,
+       12727
+      ]
+     },
+     "vocab_size": 151936
+    }
+   }
+  }
+ },
+ "prompt_ids": [
+  "pos1-n2-r12-qX-oXY-p1-k0",
+  "pos1-n2-r12-qX-oYX-p1-k0"
+ ],
+ "release": "xm1b-v1.0.0",
+ "release_commit": "4ff33f9d6dfe08988803a44098830c9ff3094391",
+ "repository": "https://github.com/pm2m1/policylens",
+ "selection_note": "Illustrative, post-hoc selection: chosen after the results were known because all three configurations changed their answer between the two orders. Only 5 of the 256 primary Study A comparisons have that property. It is not representative and was not randomly sampled; the registered aggregate estimates are the evidence.",
+ "sources_sha256": {
+  "registered_analysis/mistral-7b/A_first_token.json": "1d712a66471a7432a65878edb148e592b0b266251f14974b158c291ad9b376f9",
+  "registered_analysis/mistral-7b/B_first_token.json": "2e36392552ca2ed5bf809f04d2c57bd41657b1b3f24cea55a1cf70a1834e1277",
+  "registered_analysis/qwen3-4b/A_first_token.json": "1b1bf95cb21329d1e44868199cffeff91689def115b4277592341bcb8378952d",
+  "registered_analysis/qwen3-4b/B_first_token.json": "ebdf0be996a6bb4c1a2f4c6ed6df7111a07ff8bbb992a6c572853cb8e833a963",
+  "registered_analysis/qwen3-8b/A_first_token.json": "36771b7ccbd66fc97cdc8875eb7e3676785ceebe0f304cabed356a560f0674fd",
+  "registered_analysis/qwen3-8b/B_first_token.json": "0e327722ada16d893af6074275c148e98a92be69bf5df8acc34fee80b475cfb2",
+  "results/xm1b_cloud_mistral-7b_b32.results.zip": "7e8d7284e8cbdc43d7ef148fe8494cafb434db98ed052bc1974092bc70d14b34",
+  "results/xm1b_cloud_qwen3-8b_b32.results.zip": "3dc61ae2d907b30ce9389469b5ab6ae386421709041b32e615a1bab9a529bd4b",
+  "results/xm1b_stage1_qwen3-4b.results.zip": "5f3ba9f98e50d8027c1b7ee7856c772c8d7bde69843a68968826cbe947d00c22"
+ },
+ "study": "A"
+}

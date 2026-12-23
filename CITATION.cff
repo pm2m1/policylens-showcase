@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "This repository presents PolicyLens release xm1b-v1.0.0. Please cite the research release (preferred citation below)."
+title: "PolicyLens showcase: an offline presentation of the xm1b presentation-order study"
+type: software
+authors:
+  - family-names: Mishra
+    given-names: Parth
+version: "1.0.0"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - language models
+  - behavioural evaluation
+  - order sensitivity
+  - reproducibility
+  - AI safety
+preferred-citation:
+  type: software
+  title: "PolicyLens: presentation-order sensitivity in controlled language-model rule-application tasks"
+  authors:
+    - family-names: Mishra
+      given-names: Parth
+  version: "xm1b-1.0.0"
+  repository-code: "https://github.com/pm2m1/policylens"
+  url: "https://github.com/pm2m1/policylens"
+  license:
+    - Apache-2.0
+    - CC-BY-4.0

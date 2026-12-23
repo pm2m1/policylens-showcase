@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="516" viewBox="0 0 880 516" role="img" aria-labelledby="title desc">
+<title id="title">Experimental design</title>
+<desc id="desc">A prompt with two records, a request, a policy and a codebook. Record order is varied in both studies; clause order, codebook-entry order and wording only in Study B. Swapping the requested record is the positive control.</desc>
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#d9d9d9"/><line x1="0" y1="0" x2="0" y2="6" stroke="#9a9a9a" stroke-width="2"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker></defs>
+<rect x="0.5" y="0.5" width="879.0" height="515.0" rx="10" fill="#ffffff" stroke="#e5e5e5" stroke-width="1"/>
+<text x="40.0" y="36.0" font-size="18" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">One rule, one correct answer, presentation changed one line at a time</text>
+<text x="40.0" y="58.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Prompt abbreviated. Swapping a presentation line never changes the correct answer; the oracle checks this on the rendered text.</text>
+<rect x="40.0" y="70.0" width="470.0" height="230.0" rx="8" fill="#f6f7f9" stroke="#e5e5e5" stroke-width="1"/>
+<text x="54.0" y="92.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">This is a synthetic queue-assignment task. ...</text>
+<text x="54.0" y="122.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">- Hollyhock: report one = YES; report two = YES</text>
+<rect x="46.0" y="107.0" width="4.0" height="52.0" rx="2" fill="#257de0" stroke="none" stroke-width="1"/>
+<line x1="510.0" y1="133.0" x2="540.0" y2="133.0" stroke="#257de0" stroke-width="1.5"/>
+<text x="546.0" y="137.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">record order</text>
+<text x="54.0" y="152.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">- Tarragon: report one = NO; report two = NO</text>
+<text x="54.0" y="182.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">The record in question is Hollyhock.</text>
+<rect x="46.0" y="167.0" width="4.0" height="22.0" rx="2" fill="#f47230" stroke="none" stroke-width="1"/>
+<line x1="510.0" y1="178.0" x2="540.0" y2="178.0" stroke="#f47230" stroke-width="1.5"/>
+<text x="546.0" y="182.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">request (positive control)</text>
+<text x="54.0" y="212.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Policy: [agree -&gt; queue B] [disagree -&gt; queue A]</text>
+<rect x="46.0" y="197.0" width="4.0" height="22.0" rx="2" fill="#1757ac" stroke="none" stroke-width="1"/>
+<line x1="510.0" y1="208.0" x2="540.0" y2="208.0" stroke="#1757ac" stroke-width="1.5"/>
+<text x="546.0" y="212.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">clause order (Study B)</text>
+<text x="54.0" y="242.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Codebook: [F for queue B] [E for queue A]</text>
+<rect x="46.0" y="227.0" width="4.0" height="22.0" rx="2" fill="#1757ac" stroke="none" stroke-width="1"/>
+<line x1="510.0" y1="238.0" x2="540.0" y2="238.0" stroke="#1757ac" stroke-width="1.5"/>
+<text x="546.0" y="242.0" font-size="12.5" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">entry order (Study B)</text>
+<text x="54.0" y="272.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Give only the code.  Answer:</text>
+<rect x="40.0" y="326.0" width="390.0" height="166.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.2"/>
+<text x="54.0" y="348.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Study A (2,048 prompts)</text>
+<text x="54.0" y="370.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Reuses the 2,048 prompts of the earlier pos1 run</text>
+<text x="54.0" y="389.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">8 name pairs x 16 report patterns x requested record</text>
+<text x="54.0" y="408.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">x record order x policy x codebook</text>
+<text x="54.0" y="427.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Estimand: change in queue-B answers, requested first vs second</text>
+<text x="54.0" y="446.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">(256 primary order comparisons, policy P1)</text>
+<text x="54.0" y="465.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">seed 20261219, digest 56a7eeb032e3...</text>
+<rect x="450.0" y="326.0" width="390.0" height="166.0" rx="8" fill="#ffffff" stroke="#257de0" stroke-width="1.2"/>
+<text x="464.0" y="348.0" font-size="14" fill="#191919" text-anchor="start" font-weight="bold" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Study B (32,768 prompts)</text>
+<text x="464.0" y="370.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">New fully crossed design</text>
+<text x="464.0" y="389.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">16 name pairs x 16 report vectors x requested record</text>
+<text x="464.0" y="408.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">x record order x policy x codebook x clause order</text>
+<text x="464.0" y="427.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">x codebook-entry order x 2 wordings</text>
+<text x="464.0" y="446.0" font-size="12" fill="#191919" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Estimand: change toward the first-listed clause's queue</text>
+<text x="464.0" y="465.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">(8,192 comparisons); seed 20261220, digest 5763b474f747...</text>
+</svg>

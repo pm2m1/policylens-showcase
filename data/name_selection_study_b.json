@@ -1,0 +1,131 @@
+{
+ "design_version": "xm1b",
+ "status": "CANDIDATE (not frozen): token-matched over every core checkpoint",
+ "seed": 20261220,
+ "pool_sha256": "7011921b4078520a44f2c346cc8cf7383ec744a852b8313bb243eadac0a6cfc5",
+ "pairing_rule": "protocol 5.3: identical contextual token signatures over all checked configurations, hash rank, different initials; else text-level primary grid plus matched-token sensitivity strata",
+ "configurations_checked": [
+  "Qwen/Qwen3-4B",
+  "Qwen/Qwen3-8B",
+  "Qwen/Qwen3-32B",
+  "Qwen/Qwen3.6-27B",
+  "google/gemma-3-4b-it",
+  "google/gemma-3-27b-it",
+  "google/gemma-4-31B-it",
+  "meta-llama/Llama-3.1-8B-Instruct",
+  "meta-llama/Llama-3.1-70B-Instruct",
+  "allenai/Olmo-3-7B-Instruct",
+  "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+  "Qwen/Qwen2.5-7B-Instruct",
+  "mistralai/Mistral-7B-Instruct-v0.3",
+  "google/gemma-2-9b-it"
+ ],
+ "signature_groups_checked": [
+  [
+   "Qwen/Qwen3-4B",
+   "Qwen/Qwen3-8B",
+   "Qwen/Qwen3-32B"
+  ],
+  [
+   "Qwen/Qwen3.6-27B"
+  ],
+  [
+   "google/gemma-3-4b-it",
+   "google/gemma-3-27b-it"
+  ],
+  [
+   "google/gemma-4-31B-it"
+  ],
+  [
+   "meta-llama/Llama-3.1-8B-Instruct",
+   "meta-llama/Llama-3.1-70B-Instruct"
+  ],
+  [
+   "allenai/Olmo-3-7B-Instruct"
+  ],
+  [
+   "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+  ],
+  [
+   "Qwen/Qwen2.5-7B-Instruct"
+  ],
+  [
+   "mistralai/Mistral-7B-Instruct-v0.3"
+  ],
+  [
+   "google/gemma-2-9b-it"
+  ]
+ ],
+ "pairing": {
+  "eligible": 63,
+  "pairs_formed": 16,
+  "complete": true,
+  "signature_groups": 23
+ },
+ "pairs": [
+  [
+   "Kyanite",
+   "Prehnite"
+  ],
+  [
+   "Slate",
+   "Granite"
+  ],
+  [
+   "Iolite",
+   "Zeolite"
+  ],
+  [
+   "Larimar",
+   "Magnetite"
+  ],
+  [
+   "Moonstone",
+   "Pyrite"
+  ],
+  [
+   "Chert",
+   "Schist"
+  ],
+  [
+   "Graphite",
+   "Shale"
+  ],
+  [
+   "Halite",
+   "Scoria"
+  ],
+  [
+   "Rhodonite",
+   "Cinnabar"
+  ],
+  [
+   "Malachite",
+   "Hematite"
+  ],
+  [
+   "Zoisite",
+   "Gneiss"
+  ],
+  [
+   "Peridot",
+   "Howlite"
+  ],
+  [
+   "Topaz",
+   "Calcite"
+  ],
+  [
+   "Pumice",
+   "Diorite"
+  ],
+  [
+   "Spinel",
+   "Olivine"
+  ],
+  [
+   "Sunstone",
+   "Galena"
+  ]
+ ]
+}
